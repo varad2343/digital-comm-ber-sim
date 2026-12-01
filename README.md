@@ -1,5 +1,7 @@
 # Digital Communication BER Simulator
 
+![digital-comm-ber-sim technical overview](docs/figure.jpg)
+
 Monte Carlo bit-error-rate simulation of **BPSK, QPSK and Gray-coded 16-QAM** over **AWGN** and **flat Rayleigh fading** channels, checked against closed-form theory.
 
 ![BER curves](docs/ber.png)
